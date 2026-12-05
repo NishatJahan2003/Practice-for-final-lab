@@ -1,0 +1,3 @@
+taking id number
+taking name
+taking photos
